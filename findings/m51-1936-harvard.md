@@ -128,11 +128,11 @@ reported_to: not yet
 
 ## Plain-language summary
 
-A small spot appears just southeast of the Whirlpool Galaxy in two Harvard photographs taken six weeks apart. It looks brighter in April, but both photographs came from the same camera and the March measurement is close to the faintest stars the plate recorded.
+A small spot appears east-northeast of the Whirlpool Galaxy’s nucleus in two Harvard photographs taken six weeks apart. It looks brighter in April, but both photographs came from the same camera and the March measurement is close to the faintest stars the plate recorded.
 
 ## Introduction
 
-I searched Harvard plate cutouts for changes that recur at approximately the same position. This candidate lies about 3.7 arcmin from the center of M51. Its distance and any connection to the galaxy are unknown.
+I searched Harvard plate cutouts for changes that recur at approximately the same position. This candidate lies about 3.8 arcmin from the nucleus of M51. Its distance and any connection to the galaxy are unknown.
 
 ## Methods
 
